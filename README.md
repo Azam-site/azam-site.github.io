@@ -1,6 +1,6 @@
 # Azamjon Yoqubzoda’s portfolio
 
-This is my personal portfolio for SITE 1101 (Principles of Information Systems) at ADA University. Home introduces me, About covers my background and interests, and Projects shows my work on Hour of Code and Hour of AI.
+This is my personal portfolio for SITE 1101 (Principles of Information Systems) at ADA University. Home introduces me, About covers my background and interests, and Projects shows my work on Hour of Code and Robotics.
 
 ## Preview locally
 
